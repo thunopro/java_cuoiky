@@ -1,0 +1,9 @@
+{
+    "vscode-pets.petSize": "medium",
+    "vscode-pets.petColor": "warrior",
+    "vscode-pets.theme": "none",
+    "java.project.referencedLibraries": [],
+    "java.project.sourcePaths": [
+        "src/com/oop/project"
+    ]
+}
